@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Internal and External CSS</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        .intro {
+            color: darkgreen;
+            font-size: 20px;
+            text-align: center;
+        }
+
+        .box {
+            background-color: lightyellow;
+            padding: 20px;
+            margin: 20px;
+            border: 2px solid orange;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p class="intro">
+            Learning Internal and External CSS
+        </p>
+    </header>
+
+    <main>
+        <div class="box">
+            <h2>Internal CSS</h2>
+            <p>
+                This box uses internal CSS for its background,
+                padding, margin, and border.
+            </p>
+        </div>
+
+        <section class="external-box">
+            <h2>External CSS</h2>
+            <p>
+                This section uses styles defined in an
+                external CSS file named style.css.
+            </p>
+        </section>
+
+        <div class="box">
+            <h2>Combined Styling</h2>
+            <p>
+                This webpage uses both internal and external CSS.
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Created using HTML and CSS</p>
+    </footer>
+
+</body>
+</html>

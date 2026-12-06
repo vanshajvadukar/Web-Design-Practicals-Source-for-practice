@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <!-- Font Awesome CDN for simple icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f9f9f9;
+    }
+    nav {
+      background: #222;
+      padding: 12px;
+      text-align: center;
+      border-radius: 6px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #4da6ff;
+    }
+    section {
+      background: #fff;
+      padding: 20px;
+      margin-top: 20px;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+    }
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .profile img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+    }
+    .project-card {
+      border: 1px solid #ddd;
+      padding: 12px;
+      margin-top: 10px;
+      border-radius: 5px;
+    }
+    .project-card img {
+      width: 100%;
+      max-height: 140px;
+      object-fit: cover;
+      border-radius: 4px;
+    }
+    input, textarea, button {
+      width: 100%;
+      padding: 8px;
+      margin: 6px 0 12px;
+      box-sizing: border-box;
+    }
+    button {
+      background: #0066cc;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#about">About Me</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About Me -->
+  <section id="about">
+    <h2><i class="fa-solid fa-user"></i> About Me</h2>
+    <div class="profile">
+      <img src="https://placehold.co/100x100?text=Photo" alt="Student Profile Photo">
+      <div>
+        <p>Hello! I'm <strong>Rohan Verma</strong>, a 2nd-year B.Tech CSE student learning web development and programming.</p>
+        <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a> |
+        <a href="https://linkedin.com" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2><i class="fa-solid fa-code"></i> Skills</h2>
+    <ul>
+      <li>HTML5 &amp; CSS3</li>
+      <li>JavaScript Basics</li>
+      <li>C / C++ &amp; Python</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2><i class="fa-solid fa-folder-open"></i> Projects</h2>
+    <div class="project-card">
+      <img src="https://placehold.co/600x140?text=Calculator+Project" alt="Calculator Screenshot">
+      <h3>Simple Calculator</h3>
+      <p>A basic calculator built using HTML, CSS, and JavaScript.</p>
+      <a href="https://github.com" target="_blank"><i class="fa-solid fa-link"></i> View on GitHub</a>
+    </div>
+    <div class="project-card">
+      <img src="https://placehold.co/600x140?text=Todo+List+App" alt="To-Do List Screenshot">
+      <h3>To-Do List Web App</h3>
+      <p>Helps students keep track of daily assignments and tasks.</p>
+      <a href="https://github.com" target="_blank"><i class="fa-solid fa-link"></i> View on GitHub</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2><i class="fa-solid fa-envelope"></i> Contact</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="3" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; 2026 Rohan Verma | Personal Portfolio
+  </footer>
+
+</body>
+</html>

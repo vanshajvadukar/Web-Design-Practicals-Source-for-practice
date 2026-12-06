@@ -1,0 +1,78 @@
+<!--1. Apply CSS styles to HTML elements
+2. Use tag, class (className), and ID (#idName) selectors.
+3. Change text color, background color, margins, and padding.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors Example</title>
+    <style>
+        /* 1. Tag Selector (targets all matching HTML tags) */
+        body {
+            background-color: #f4f6f8;
+            color: #333333;
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        p {
+            color: #444444;
+            margin-bottom: 15px;
+        }
+
+        /* 2. ID Selector (targets a single unique element using #idName) */
+        #main-header {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            margin-bottom: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* 3. Class Selector (targets multiple elements sharing .className) */
+        .info-card {
+            background-color: #ffffff;
+            color: #1f2937;
+            margin: 15px 0;
+            padding: 20px;
+            border-left: 5px solid #2563eb;
+        }
+
+        .highlight-box {
+            background-color: #fef3c7;
+            color: #92400e;
+            margin-top: 20px;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Styled using ID selector (#main-header) -->
+    <header id="main-header">
+        <h1>CSS Selectors & Box Model</h1>
+    </header>
+
+    <!-- Styled using Class selector (.info-card) and Tag selector (<p>) -->
+    <section class="info-card">
+        <h2>Tag & Class Selectors</h2>
+        <p>This paragraph uses a tag selector for text color and bottom margin.</p>
+        <p>The container around it uses a class selector for background color, margin, and padding.</p>
+    </section>
+
+    <!-- Reusing the same Class selector (.info-card) -->
+    <section class="info-card">
+        <h2>Reusable Styling</h2>
+        <p>Because classes are reusable, this second box automatically gets the exact same spacing and colors.</p>
+    </section>
+
+    <!-- Styled using another Class selector (.highlight-box) -->
+    <div class="highlight-box">
+        Note: Margin creates space outside an element, while padding creates space inside it.
+    </div>
+
+</body>
+</html>
+

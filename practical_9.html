@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive CSS Grid Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #263b5e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .content, .sidebar {
+            padding: 25px;
+            border-radius: 8px;
+            background-color: white;
+        }
+
+        .content {
+            background-color: #dceeff;
+        }
+
+        .sidebar {
+            background-color: #ffe4c4;
+        }
+
+        footer {
+            background-color: #263b5e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Tablet layout */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Mobile layout */
+        @media (max-width: 480px) {
+            header {
+                padding: 12px;
+                font-size: 14px;
+            }
+
+            .container {
+                padding: 10px;
+                gap: 10px;
+            }
+
+            .content, .sidebar {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Responsive Website</h1>
+        <p>Learning CSS Grid</p>
+    </header>
+
+    <main class="container">
+
+        <section class="content">
+            <h2>Main Content</h2>
+            <p>
+                This is the main content area of the website.
+                It occupies two parts of the available grid space.
+            </p>
+        </section>
+
+        <aside class="sidebar">
+            <h2>Sidebar</h2>
+            <p>
+                This is the sidebar area. It occupies one part
+                of the available grid space.
+            </p>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>Created using HTML and CSS Grid</p>
+    </footer>
+
+</body>
+</html>
